@@ -1,0 +1,1363 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Плейбук: прибыльный мини-продукт</title>
+<meta name="description" content="Плейбук практикума «Антихрупкая система продаж»: как собрать недорогой платный продукт, который покупают импульсом и после которого идут за большим. Тема, форматы, объём, упаковка, цена и чек-лист.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0E0D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500&display=swap" rel="stylesheet">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('dm-theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  })();
+</script>
+<style>
+  :root {
+    --bg: #F4F5F0;
+    --surface: #FFFFFF;
+    --surface-2: #ECEDE6;
+    --ink: #0B0E0D;
+    --ink-2: #2A302D;
+    --muted: #5D645F;
+    --line: #DCDED5;
+    --lime: #C8F135;
+    --lime-soft: rgba(200, 241, 53, .38);
+    --link: #0B0E0D;
+    --shadow: 0 1px 2px rgba(11,14,13,.04), 0 8px 24px rgba(11,14,13,.06);
+    --c-blue: #3B82F6;
+    --c-red: #EF4444;
+    --c-orange: #F59E0B;
+    --c-yellow: #EAB308;
+    --c-purple: #8B5CF6;
+    --c-green: #22C55E;
+    --c-brown: #B45309;
+    --c-gray: #8A918C;
+    --tint: 9%;
+    --radius: 18px;
+    --dark-card: #0B0E0D;
+    --dark-card-line: #0B0E0D;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0B0E0D; --surface: #131816; --surface-2: #1A201D;
+      --ink: #F4F5F0; --ink-2: #D9DCD3; --muted: #9AA29C; --line: #262D29;
+      --lime-soft: rgba(200, 241, 53, .16); --link: #C8F135;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+      --tint: 13%; --dark-card: #1A201D; --dark-card-line: rgba(200,241,53,.35);
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0B0E0D; --surface: #131816; --surface-2: #1A201D;
+    --ink: #F4F5F0; --ink-2: #D9DCD3; --muted: #9AA29C; --line: #262D29;
+    --lime-soft: rgba(200, 241, 53, .16); --link: #C8F135;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+    --tint: 13%; --dark-card: #1A201D; --dark-card-line: rgba(200,241,53,.35);
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 16px; line-height: 1.65; font-weight: 500;
+    -webkit-font-smoothing: antialiased;
+    transition: background .25s ease, color .25s ease;
+  }
+  b, strong { font-weight: 700; color: var(--ink); }
+  i, em { font-style: italic; }
+  u { text-decoration-color: var(--lime); text-decoration-thickness: 3px; text-underline-offset: 3px; }
+  a { color: var(--link); text-decoration-color: var(--lime); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  :focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; border-radius: 6px; }
+
+  /* ---------- top bar ---------- */
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: color-mix(in srgb, var(--bg) 86%, transparent);
+    backdrop-filter: saturate(160%) blur(14px); -webkit-backdrop-filter: saturate(160%) blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar__in { max-width: 1240px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 10px; min-width: 0; text-decoration: none; color: var(--ink); }
+  .brand__dot { width: 30px; height: 30px; border-radius: 9px; background: var(--lime); color: #0B0E0D; display: grid; place-items: center; font-weight: 900; font-size: 15px; flex: none; }
+  .brand__txt { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
+  .brand__name { font-weight: 800; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .brand__sub { font-size: 11.5px; color: var(--muted); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .theme-btn { flex: none; display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: 700 13px "Montserrat", sans-serif; cursor: pointer; }
+  .theme-btn:hover { border-color: var(--ink); }
+  .theme-btn svg { width: 17px; height: 17px; }
+  .theme-btn .i-sun { display: none; }
+  :root[data-theme="dark"] .theme-btn .i-sun { display: block; }
+  :root[data-theme="dark"] .theme-btn .i-moon { display: none; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-btn .i-sun { display: block; }
+    :root:not([data-theme="light"]) .theme-btn .i-moon { display: none; }
+  }
+  .progress { position: absolute; left: 0; bottom: -1px; height: 3px; width: 0; background: var(--lime); transition: width .1s linear; }
+
+  /* ---------- layout ---------- */
+  .layout { max-width: 1240px; margin: 0 auto; padding: 0 16px; display: grid; grid-template-columns: 1fr; }
+  main { min-width: 0; max-width: 800px; width: 100%; margin: 0 auto; padding-bottom: 80px; }
+  .side { display: none; }
+  @media (min-width: 1100px) {
+    .layout { grid-template-columns: 270px minmax(0, 1fr); gap: 56px; }
+    main { margin: 0; }
+    .side { display: block; }
+    .side__in { position: sticky; top: 76px; padding: 28px 0 40px; max-height: calc(100vh - 76px); overflow: auto; }
+  }
+  .side__label { font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 12px 12px; }
+  .side nav a { display: block; padding: 8px 12px; border-radius: 10px; text-decoration: none; color: var(--muted); font-size: 13.5px; font-weight: 600; line-height: 1.35; border-left: 3px solid transparent; }
+  .side nav a:hover { color: var(--ink); background: var(--surface); }
+  .side nav a.is-active { color: var(--ink); background: var(--surface); border-left-color: var(--lime); }
+  .side nav a .n { display: block; font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+
+  /* ---------- hero ---------- */
+  .hero { padding: 36px 0 8px; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+  .chip--lime { background: var(--lime); color: #0B0E0D; }
+  .chip--ghost { border: 1px solid var(--line); color: var(--muted); background: var(--surface); }
+  h1 { font-size: clamp(32px, 7.4vw, 54px); line-height: 1.04; letter-spacing: -.025em; font-weight: 900; margin: 0 0 18px; }
+  h1 .hl { background: linear-gradient(transparent 58%, var(--lime-soft) 58%, var(--lime-soft) 92%, transparent 92%); padding: 0 .06em; }
+  .lead { font-size: 17.5px; line-height: 1.6; color: var(--ink-2); margin: 0 0 14px; }
+  .hero .note { font-size: 14.5px; color: var(--muted); margin: 0 0 18px; }
+  .result-card { background: var(--dark-card); color: #F4F5F0; border: 1px solid var(--dark-card-line); border-radius: var(--radius); padding: 20px 22px; display: flex; gap: 14px; align-items: flex-start; margin: 18px 0; }
+  .result-card b { color: var(--lime); }
+  .result-card__ico { flex: none; width: 40px; height: 40px; border-radius: 12px; background: var(--lime); display: grid; place-items: center; font-size: 20px; }
+  .result-card p { margin: 0; font-size: 15.5px; line-height: 1.55; }
+
+  /* ---------- sections ---------- */
+  section { scroll-margin-top: 76px; }
+  .sec { padding-top: 44px; }
+  .sec + .sec { border-top: 1px solid var(--line); margin-top: 44px; }
+  .part-label { font-size: 13px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); display: flex; align-items: center; gap: 10px; margin-bottom: 10px; flex-wrap: wrap; }
+  .part-label .num { background: var(--lime); color: #0B0E0D; border-radius: 8px; padding: 3px 9px; letter-spacing: .02em; }
+  h2.sec-title { font-size: clamp(25px, 5vw, 34px); line-height: 1.15; letter-spacing: -.02em; font-weight: 900; margin: 0 0 12px; }
+  h3 { font-size: 20px; line-height: 1.3; font-weight: 800; letter-spacing: -.01em; margin: 34px 0 12px; scroll-margin-top: 84px; }
+  h4 { font-size: 17px; font-weight: 800; margin: 24px 0 10px; scroll-margin-top: 84px; }
+  p { margin: 0 0 14px; }
+  .sec-intro { color: var(--ink-2); }
+  ul, ol { margin: 0 0 16px; padding-left: 0; list-style: none; }
+  ul > li, ol > li { position: relative; padding-left: 26px; margin-bottom: 9px; }
+  ul > li::before { content: ""; position: absolute; left: 6px; top: .66em; width: 7px; height: 7px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 2px color-mix(in srgb, var(--ink) 12%, transparent); }
+  ol { counter-reset: n; }
+  ol > li { counter-increment: n; padding-left: 38px; }
+  ol > li::before { content: counter(n); position: absolute; left: 0; top: 1px; width: 26px; height: 26px; border-radius: 8px; background: var(--ink); color: var(--bg); font-size: 13px; font-weight: 800; display: grid; place-items: center; line-height: 1; }
+
+  /* ---------- toolbar ---------- */
+  .tools { display: flex; justify-content: flex-end; margin: -4px 0 10px; }
+  .tool-btn { border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: 700 12.5px "Montserrat", sans-serif; height: 34px; padding: 0 14px; border-radius: 999px; cursor: pointer; }
+  .tool-btn:hover { border-color: var(--ink); }
+
+  /* ---------- TOC ---------- */
+  .toc { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); }
+  .toc h2 { margin: 0 0 14px; font-size: 22px; font-weight: 900; letter-spacing: -.01em; }
+  .toc ol { margin: 0; }
+  .toc ol > li { margin-bottom: 6px; padding-left: 0; }
+  .toc ol > li::before { display: none; }
+  .toc a { display: flex; gap: 12px; align-items: center; padding: 10px 12px; border-radius: 12px; text-decoration: none; color: var(--ink); font-weight: 600; font-size: 15px; line-height: 1.35; background: var(--surface-2); transition: transform .15s ease, background .15s ease; }
+  .toc a:hover { background: var(--lime-soft); transform: translateX(3px); }
+  .toc a .k { flex: none; min-width: 34px; height: 30px; padding: 0 6px; border-radius: 9px; background: var(--ink); color: var(--bg); display: grid; place-items: center; font-size: 12.5px; font-weight: 800; }
+  .toc a .arr { margin-left: auto; color: var(--muted); font-weight: 800; }
+
+  /* ---------- callouts ---------- */
+  .co { --c: var(--c-gray); position: relative; display: flex; gap: 14px; align-items: flex-start; padding: 18px 20px; margin: 18px 0; border-radius: 16px; background: color-mix(in srgb, var(--c) var(--tint), var(--surface)); border: 1px solid color-mix(in srgb, var(--c) 28%, var(--line)); }
+  .co__ico { flex: none; font-size: 22px; line-height: 1.3; }
+  .co__body { min-width: 0; flex: 1; }
+  .co__body > :last-child { margin-bottom: 0; }
+  .co__body p { margin-bottom: 10px; }
+  .co--blue { --c: var(--c-blue); } .co--red { --c: var(--c-red); } .co--orange { --c: var(--c-orange); }
+  .co--yellow { --c: var(--c-yellow); } .co--purple { --c: var(--c-purple); } .co--green { --c: var(--c-green); }
+  .co--brown { --c: var(--c-brown); }
+  .co--lead .co__body p:first-child { font-size: 17px; line-height: 1.5; }
+  .co--ex { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--lime); }
+  .co__k { display: inline-block; font-size: 11.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+  .quote { margin: 0 0 10px; padding-left: 14px; border-left: 2px solid var(--line); color: var(--ink-2); }
+  .osteo { margin-top: 12px; padding: 12px 14px; border-radius: 12px; background: var(--surface-2); }
+  .osteo .co__k { color: var(--ink); }
+
+  /* ---------- flow (порядок работы) ---------- */
+  .flow { display: grid; grid-template-columns: 1fr; gap: 8px; margin: 18px 0; counter-reset: f; }
+  .flow a { counter-increment: f; display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 14px; text-decoration: none; color: var(--ink); background: var(--surface); border: 1px solid var(--line); font-weight: 700; font-size: 14.5px; line-height: 1.35; transition: border-color .15s ease, transform .15s ease; }
+  .flow a::before { content: counter(f); flex: none; width: 28px; height: 28px; border-radius: 9px; background: var(--lime); color: #0B0E0D; display: grid; place-items: center; font-size: 13px; font-weight: 900; }
+  .flow a::after { content: "→"; margin-left: auto; color: var(--muted); }
+  .flow a:hover { border-color: var(--ink); transform: translateX(3px); }
+  .flow a small { display: block; font-weight: 600; color: var(--muted); font-size: 12.5px; }
+  @media (min-width: 760px) { .flow { grid-template-columns: 1fr 1fr; } }
+
+  /* ---------- tabs ---------- */
+  .tabs { margin: 20px 0; }
+  .tabs__list { display: flex; flex-wrap: wrap; gap: 6px; padding: 5px; border-radius: 14px; background: var(--surface-2); }
+  .tabs__list::-webkit-scrollbar { display: none; }
+  .tab { flex: 1 1 auto; border: 0; cursor: pointer; padding: 10px 14px; border-radius: 10px; font: 700 14px "Montserrat", sans-serif; color: var(--muted); background: transparent; white-space: nowrap; }
+  .tab[aria-selected="true"] { background: var(--surface); color: var(--ink); box-shadow: var(--shadow); }
+  .tab .tn { display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 4px; border-radius: 7px; margin-right: 6px; background: var(--line); color: var(--ink); font-size: 12px; font-weight: 800; }
+  .tab[aria-selected="true"] .tn { background: var(--lime); color: #0B0E0D; }
+  .tabpanel { padding: 6px 2px 0; }
+  .tabpanel[hidden] { display: none; }
+  .tabpanel > h4:first-child { margin-top: 14px; }
+  .tab-badge { display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; vertical-align: middle; }
+  .tab-badge--must { background: var(--lime); color: #0B0E0D; }
+  .tab-badge--opt { background: var(--surface-2); color: var(--muted); border: 1px solid var(--line); }
+
+  /* ---------- accordions ---------- */
+  details.acc { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; margin-bottom: 10px; overflow: hidden; scroll-margin-top: 84px; }
+  details.acc > summary { list-style: none; cursor: pointer; padding: 16px 18px; font-weight: 800; font-size: 16.5px; line-height: 1.35; display: flex; gap: 12px; align-items: center; }
+  details.acc > summary::-webkit-details-marker { display: none; }
+  details.acc > summary::after { content: "+"; margin-left: auto; flex: none; width: 30px; height: 30px; border-radius: 9px; background: var(--surface-2); display: grid; place-items: center; font-size: 19px; font-weight: 700; transition: transform .2s ease, background .2s ease; }
+  details.acc[open] > summary::after { transform: rotate(45deg); background: var(--lime); color: #0B0E0D; }
+  details.acc > summary .bn { flex: none; min-width: 34px; height: 30px; padding: 0 8px; border-radius: 9px; display: grid; place-items: center; font-size: 12.5px; font-weight: 900; background: var(--ink); color: var(--bg); }
+  details.acc > summary .opt { font-size: 11px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+  .acc__body { padding: 4px 18px 18px; border-top: 1px dashed var(--line); }
+  .acc__body > :first-child { margin-top: 14px; }
+  details.acc.g-blue > summary .bn { background: var(--c-blue); color: #fff; }
+  details.acc.g-green > summary .bn { background: var(--c-green); color: #0B0E0D; }
+  details.acc.g-yellow > summary .bn { background: var(--c-yellow); color: #0B0E0D; }
+
+  .field { margin: 0 0 12px; }
+  .field__k { display: block; font-size: 12px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+  .feel { padding: 12px 14px; border-radius: 12px; background: var(--lime-soft); margin: 0 0 12px; }
+  .feel .field__k { color: var(--ink); }
+
+  /* ---------- part groups (структура) ---------- */
+  .group-head { display: flex; align-items: center; gap: 12px; margin: 36px 0 10px; padding: 14px 16px; border-radius: 14px; background: var(--surface-2); }
+  .group-head .sq { flex: none; width: 16px; height: 16px; border-radius: 5px; }
+  .group-head h3 { margin: 0; font-size: 18px; letter-spacing: .02em; }
+  .group-head p { margin: 2px 0 0; font-size: 14.5px; color: var(--ink-2); }
+
+  .map { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin: 18px 0 6px; }
+  @media (min-width: 640px) { .map { grid-template-columns: repeat(10, minmax(0, 1fr)); } }
+  .map a { text-decoration: none; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 10px 4px; border-radius: 12px; color: #0B0E0D; font-weight: 900; font-size: 18px; line-height: 1; transition: transform .15s ease; min-height: 54px; }
+  .map a span { max-width: 100%; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: anywhere; font-size: 10px; font-weight: 700; letter-spacing: .02em; opacity: .85; text-align: center; line-height: 1.15; }
+  .map a:hover { transform: translateY(-2px); }
+  .map .m-blue { background: #BFD8FF; } .map .m-green { background: #C9F0D1; } .map .m-yellow { background: #FBE7A1; }
+  .map-legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--muted); font-weight: 600; margin-bottom: 8px; }
+  .map-legend i { display: inline-block; width: 11px; height: 11px; border-radius: 4px; margin-right: 6px; vertical-align: -1px; font-style: normal; }
+
+  /* ---------- steps inside block 5/6 ---------- */
+  .step { margin: 22px 0 10px; display: flex; align-items: center; gap: 10px; font-size: 16.5px; font-weight: 800; }
+  .step .sn { flex: none; padding: 3px 10px; border-radius: 8px; background: var(--c-blue); color: #fff; font-size: 12.5px; font-weight: 800; letter-spacing: .03em; }
+
+  /* ---------- chain (тест поэтому) ---------- */
+  .chain { list-style: none; margin: 12px 0 6px; padding: 0; counter-reset: none; }
+  .chain li { position: relative; padding: 10px 14px; margin: 0 0 26px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); font-weight: 600; font-size: 14.5px; }
+  .chain li::before { display: none; }
+  .chain li:not(:last-child)::after { content: "поэтому ↓"; position: absolute; left: 14px; bottom: -22px; font-size: 11.5px; font-weight: 800; letter-spacing: .04em; color: var(--ink); background: var(--lime); padding: 1px 8px; border-radius: 999px; }
+  .chain li:last-child { border-color: var(--c-green); box-shadow: 0 0 0 2px color-mix(in srgb, var(--c-green) 40%, transparent); }
+
+  /* ---------- templates with copy ---------- */
+  .tpl { list-style: none; margin: 8px 0 0; padding: 0; }
+  .tpl li { padding: 0; margin: 0 0 8px; display: flex; gap: 10px; align-items: flex-start; }
+  .tpl li::before { display: none; }
+  .tpl code { flex: 1; font-family: inherit; font-weight: 600; font-size: 14.5px; background: var(--surface); border: 1px dashed color-mix(in srgb, var(--c-green) 60%, var(--line)); border-radius: 10px; padding: 9px 12px; color: var(--ink); }
+  .copy { flex: none; height: 38px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: 700 12.5px "Montserrat", sans-serif; cursor: pointer; }
+  .copy:hover { border-color: var(--ink); }
+  .copy.ok { background: var(--lime); border-color: var(--lime); color: #0B0E0D; }
+
+  /* ---------- cards grids ---------- */
+  .grid2 { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 18px 0; }
+  @media (min-width: 680px) { .grid2 { grid-template-columns: 1fr 1fr; } }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+  .card__t { font-weight: 800; margin: 0 0 6px; font-size: 15.5px; }
+  .card p:last-child { margin-bottom: 0; }
+
+  .pairs { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 18px 0; }
+  @media (min-width: 680px) { .pairs { grid-template-columns: 1fr 1fr; } }
+  .pair { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+  .pair__n { font-size: 12px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+  .pair__bad { color: var(--muted); text-decoration: line-through; text-decoration-color: var(--c-red); margin: 0 0 6px; font-size: 14.5px; }
+  .pair__good { margin: 0; font-weight: 700; font-size: 14.5px; }
+
+  .el { display: flex; gap: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin-bottom: 10px; }
+  .el__n { flex: none; width: 34px; height: 34px; border-radius: 10px; background: var(--lime); color: #0B0E0D; display: grid; place-items: center; font-size: 15px; font-weight: 900; }
+  .el__t { font-weight: 800; margin: 3px 0 8px; font-size: 16px; }
+  .el p { margin-bottom: 8px; font-size: 15px; }
+  .el p:last-child { margin-bottom: 0; }
+
+  .namecard { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin-bottom: 10px; }
+  .namecard__n { font-size: 12px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+  .namecard__t { font-weight: 800; font-size: 16px; margin: 0 0 8px; }
+  .namecard__w { margin: 0; color: var(--muted); font-size: 14px; font-style: italic; }
+
+  .words { display: grid; grid-template-columns: 1fr; gap: 8px; margin: 16px 0; }
+  @media (min-width: 680px) { .words { grid-template-columns: 1fr 1fr; } }
+  .word { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 11px 14px; font-size: 14.5px; }
+  .word b { display: block; margin-bottom: 2px; }
+
+  /* ---------- interactive checklists ---------- */
+  .chk { margin: 14px 0; }
+  .chk__head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+  .chk__count { font-size: 13px; font-weight: 800; color: var(--muted); }
+  .chk__count.done { color: var(--ink); background: var(--lime); padding: 2px 10px; border-radius: 999px; }
+  .chk label { display: flex; gap: 12px; align-items: flex-start; cursor: pointer; padding: 12px 14px; margin-bottom: 8px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); transition: border-color .15s ease; font-size: 15px; }
+  .chk label:hover { border-color: var(--muted); }
+  .chk input { position: absolute; opacity: 0; pointer-events: none; }
+  .chk .box { flex: none; width: 22px; height: 22px; margin-top: 1px; border-radius: 7px; border: 2px solid var(--muted); display: grid; place-items: center; transition: all .15s ease; }
+  .chk .box svg { width: 13px; height: 13px; opacity: 0; color: #0B0E0D; }
+  .chk input:checked + .box { background: var(--lime); border-color: var(--lime); }
+  .chk input:checked + .box svg { opacity: 1; }
+  .chk input:checked ~ .txt { color: var(--muted); }
+  .chk input:focus-visible + .box { outline: 3px solid var(--lime); outline-offset: 2px; }
+
+  .verdict { margin: 6px 0 0; padding: 12px 14px; border-radius: 12px; font-weight: 700; font-size: 14.5px; background: var(--surface-2); color: var(--ink-2); }
+  .verdict.good { background: var(--lime-soft); color: var(--ink); }
+  .verdict.warn { background: color-mix(in srgb, var(--c-orange) var(--tint), var(--surface)); }
+
+  /* name builder */
+  .builder { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; margin: 18px 0; box-shadow: var(--shadow); }
+  .builder__t { font-weight: 900; font-size: 17px; margin: 0 0 4px; }
+  .builder__s { color: var(--muted); font-size: 14px; margin: 0 0 12px; }
+  .pills { display: flex; flex-wrap: wrap; gap: 8px; }
+  .pill { cursor: pointer; user-select: none; }
+  .pill input { position: absolute; opacity: 0; pointer-events: none; }
+  .pill span { display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface-2); font-weight: 700; font-size: 13.5px; transition: all .15s ease; }
+  .pill input:checked + span { background: var(--lime); border-color: var(--lime); color: #0B0E0D; }
+  .pill input:focus-visible + span { outline: 3px solid var(--lime); outline-offset: 2px; }
+
+  /* big final checklist */
+  .score { position: sticky; top: 64px; z-index: 5; background: var(--dark-card); color: #F4F5F0; border: 1px solid var(--dark-card-line); border-radius: 16px; padding: 14px 16px; margin: 18px 0; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .score__bar { flex: 1 1 180px; height: 8px; border-radius: 999px; background: rgba(244,245,240,.15); overflow: hidden; }
+  .score__bar i { display: block; height: 100%; width: 0; background: var(--lime); transition: width .25s ease; }
+  .score__txt { font-weight: 800; font-size: 14px; }
+  .score__txt b { color: var(--lime); }
+  .score .tool-btn { background: transparent; color: #F4F5F0; border-color: rgba(244,245,240,.3); }
+  .score__verdict { flex-basis: 100%; margin: 0; font-size: 13.5px; color: rgba(244,245,240,.85); }
+
+  details.cg { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; margin-bottom: 10px; overflow: hidden; }
+  details.cg > summary { list-style: none; cursor: pointer; padding: 14px 16px; font-weight: 800; font-size: 16px; display: flex; align-items: center; gap: 10px; }
+  details.cg > summary::-webkit-details-marker { display: none; }
+  details.cg > summary .tagm { font-size: 11px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; }
+  .tagm--must { background: var(--surface-2); color: var(--ink); border: 1px solid var(--line); }
+  .tagm--opt { color: var(--muted); border: 1px dashed var(--line); }
+  details.cg > summary .gc { margin-left: auto; font-size: 13px; font-weight: 800; color: var(--muted); white-space: nowrap; }
+  details.cg > summary .gc.done { color: #0B0E0D; background: var(--lime); padding: 2px 10px; border-radius: 999px; }
+  details.cg .chk { margin: 0; padding: 0 14px 10px; }
+  details.cg .cg__hint { margin: 0 16px 10px; font-size: 13.5px; color: var(--muted); }
+
+  /* ---------- floating & footer ---------- */
+  footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 26px 0 40px; color: var(--muted); font-size: 13px; text-align: center; }
+  .fab { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 40; height: 46px; padding: 0 16px; border-radius: 999px; border: 0; cursor: pointer; background: var(--ink); color: var(--bg); font: 800 13px "Montserrat", sans-serif; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 10px 28px rgba(0,0,0,.25); opacity: 0; transform: translateY(12px); pointer-events: none; transition: all .2s ease; text-decoration: none; }
+  .fab.show { opacity: 1; transform: none; pointer-events: auto; }
+  .fab .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--lime); }
+  @media (min-width: 1100px) { .fab { display: none; } }
+  .toast { position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom)); transform: translate(-50%, 20px); background: var(--lime); color: #0B0E0D; font-weight: 800; font-size: 13.5px; padding: 10px 16px; border-radius: 999px; opacity: 0; pointer-events: none; transition: all .2s ease; z-index: 60; }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+  /* ---------- mini-product additions ---------- */
+  .pair__plain { margin: 0; font-size: 15px; }
+  .pair--good { border-color: color-mix(in srgb, var(--c-green) 45%, var(--line)); }
+  .hint { font-size: 13.5px; color: var(--muted); margin: -4px 0 12px; }
+  .pick { display: grid; gap: 8px; margin: 0 0 16px; }
+  .pick__row { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px 16px; }
+  .pick__q { margin: 0 0 4px; }
+  .pick__a { margin: 0; color: var(--ink-2); }
+  .fmt { border: 0; cursor: pointer; font: 700 14px "Montserrat", sans-serif; padding: 3px 10px; border-radius: 999px; background: var(--lime-soft); color: var(--ink); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--lime) 70%, transparent); }
+  .fmt:hover { background: var(--lime); color: #0B0E0D; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 12px; }
+  .tags span { padding: 7px 13px; border-radius: 999px; background: var(--lime-soft); font-weight: 700; font-size: 14px; }
+  .blank { background: var(--surface-2); border: 1px dashed var(--line); border-radius: 14px; padding: 16px 18px; margin: 14px 0; font-size: 15px; }
+  .blank p { margin-bottom: 10px; }
+  .fld { display: block; margin: 0 0 10px; }
+  .fld span { display: block; font-size: 12.5px; font-weight: 700; color: var(--muted); margin-bottom: 4px; }
+  .fld input { width: 100%; height: 44px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font: 500 15px "Montserrat", sans-serif; }
+  .fld input:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 3px var(--lime-soft); }
+  .fld input::placeholder { color: color-mix(in srgb, var(--muted) 70%, transparent); }
+  .kgrid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+  @media (min-width: 760px) { .kgrid { grid-template-columns: 1fr 1fr; } .kprev { position: sticky; top: 80px; align-self: start; } }
+  .kgroup { font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); margin: 14px 0 8px; padding-top: 10px; border-top: 1px dashed var(--line); }
+  .kprev__card { background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 16px; font-size: 14.5px; line-height: 1.55; min-height: 160px; }
+  .kprev__card .ph { color: var(--muted); background: var(--surface-2); border-radius: 5px; padding: 0 4px; }
+  .kprev__card p { margin: 0 0 10px; }
+  .kprev__card ul { margin: 0 0 10px; }
+  .kprev__card li { margin-bottom: 5px; }
+  .kprev__card .k-t { font-weight: 800; font-size: 16px; line-height: 1.35; }
+  .kprev__card .k-c, .kprev__card .k-f { font-style: italic; color: var(--ink-2); }
+  .kprev__btns { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
+  .tool-btn--lime { background: var(--lime); border-color: var(--lime); color: #0B0E0D; }
+  .pcard { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px 18px 6px; box-shadow: var(--shadow); }
+  .pcard__niche { font-size: 12px; font-weight: 800; letter-spacing: .08em; color: var(--muted); margin: 0 0 2px; }
+  .pcard__ctx { font-size: 13.5px; font-style: italic; color: var(--muted); margin: 0 0 10px; }
+  .pcard__t { font-size: 19px; line-height: 1.3; font-weight: 900; letter-spacing: -.01em; margin: 6px 0 10px; }
+  .pcard__s { color: var(--ink-2); }
+  .pcard__fin { font-style: italic; font-weight: 600; padding: 12px 14px; border-radius: 12px; background: var(--lime-soft); }
+  .price-scale { margin: 6px 0 16px; }
+  .price-scale__bar { display: grid; grid-template-columns: 1fr 2fr 1fr; border-radius: 12px; overflow: hidden; font-size: 12.5px; font-weight: 800; text-align: center; }
+  .price-scale .z { padding: 10px 4px; }
+  .z--low, .z--high { background: var(--surface-2); color: var(--muted); }
+  .z--ok { background: var(--lime); color: #0B0E0D; }
+  .calc { display: grid; grid-template-columns: 1fr; gap: 0 12px; }
+  @media (min-width: 560px) { .calc { grid-template-columns: 1fr 1fr; } }
+  .verdict:empty { display: none; }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="#top" aria-label="В начало плейбука">
+      <span class="brand__dot">D</span>
+      <span class="brand__txt">
+        <span class="brand__name">Плейбук · Прибыльный мини-продукт</span>
+        <span class="brand__sub">Антихрупкая система продаж</span>
+      </span>
+    </a>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Переключить светлую и тёмную тему">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
+      <span id="themeLbl">Тема</span>
+    </button>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+
+<div class="layout">
+  <aside class="side" aria-label="Навигация по плейбуку">
+    <div class="side__in">
+      <p class="side__label">Оглавление</p>
+      <nav id="sideNav">
+        <a href="#vhod"><span class="n">Старт</span>Что нужно на входе</a>
+        <a href="#glavnoe"><span class="n">Часть 1</span>Главное про мини-продукт</a>
+        <a href="#tema"><span class="n">Часть 2</span>Тема: где её брать</a>
+        <a href="#formaty"><span class="n">Часть 3</span>Форматы</a>
+        <a href="#obem"><span class="n">Часть 4</span>Объём и наполнение</a>
+        <a href="#upakovka"><span class="n">Часть 5</span>Название и упаковка</a>
+        <a href="#cena"><span class="n">Часть 6</span>Цена</a>
+        <a href="#cheklist"><span class="n">Финиш</span>Чек-лист проверки</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main id="top">
+
+    <!-- ===== HERO ===== -->
+    <div class="hero">
+      <div class="eyebrow">
+        <span class="chip chip--lime">💰 Плейбук</span>
+        <span class="chip chip--ghost">Для учеников</span>
+      </div>
+      <h1>Прибыльный <span class="hl">мини-продукт</span></h1>
+      <p class="lead">Этот плейбук помогает собрать недорогой платный продукт, который люди покупают импульсом и после которого идут за большим.</p>
+      <div class="result-card">
+        <div class="result-card__ico" aria-hidden="true">🏁</div>
+        <p><b>Что вы получите на выходе:</b> тема, формат, название и готовое описание мини-продукта, по которому остаётся сесть и собрать сам продукт.</p>
+      </div>
+      <div class="co co--yellow co--lead">
+        <div class="co__ico">⭐</div>
+        <div class="co__body">
+          <p><b>Главное, ради чего всё затевается.</b> Человек, получив мини-продукт, должен ощутить, что получил сильно больше, чем заплатил. Не «ну, нормально за свои деньги», а «подождите, и это всё за полторы тысячи?». Именно это ощущение благодарности и превращает покупателя мини-продукта в покупателя основного.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== TOC ===== -->
+    <section class="sec" id="oglavlenie" aria-labelledby="toc-h">
+      <div class="toc">
+        <h2 id="toc-h">📑 Оглавление</h2>
+        <ol>
+          <li><a href="#vhod"><span class="k">▶</span><span>Что нужно на входе и порядок работы</span><span class="arr">↓</span></a></li>
+          <li><a href="#glavnoe"><span class="k">1</span><span>Часть 1. Главное про мини-продукт</span><span class="arr">↓</span></a></li>
+          <li><a href="#tema"><span class="k">2</span><span>Часть 2. Тема: где её брать</span><span class="arr">↓</span></a></li>
+          <li><a href="#formaty"><span class="k">3</span><span>Часть 3. Форматы</span><span class="arr">↓</span></a></li>
+          <li><a href="#obem"><span class="k">4</span><span>Часть 4. Объём и наполнение</span><span class="arr">↓</span></a></li>
+          <li><a href="#upakovka"><span class="k">5</span><span>Часть 5. Название и упаковка</span><span class="arr">↓</span></a></li>
+          <li><a href="#cena"><span class="k">6</span><span>Часть 6. Цена</span><span class="arr">↓</span></a></li>
+          <li><a href="#cheklist"><span class="k">🔍</span><span>Чек-лист проверки</span><span class="arr">↓</span></a></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== ВХОД ===== -->
+    <section class="sec" id="vhod">
+      <div class="part-label"><span class="num">Старт</span></div>
+      <h2 class="sec-title">Что нужно на входе</h2>
+      <ul>
+        <li>Основной продукт и цель, к которой он ведёт клиента.</li>
+        <li>Список затыков клиента на пути к этой цели.</li>
+        <li>Лид-магнит, если он уже есть, чтобы мини-продукт стоял следом за ним, а не сбоку.</li>
+      </ul>
+
+      <h3 id="poryadok">Порядок работы</h3>
+      <div class="co co--blue">
+        <div class="co__ico">🧭</div>
+        <div class="co__body"><p>Цель клиента → список затыков → выбор одного или связки → формулировка облегчения → формат → объём → название и упаковка → цена.</p></div>
+      </div>
+      <div class="flow" aria-label="Порядок работы по шагам">
+        <a href="#tema-algoritm">Цель клиента<small>Часть 2</small></a>
+        <a href="#tema-algoritm">Список затыков<small>Часть 2</small></a>
+        <a href="#tema-algoritm">Выбор одного или связки<small>Часть 2</small></a>
+        <a href="#oblegchenie">Формулировка облегчения<small>Часть 2</small></a>
+        <a href="#formaty">Формат<small>Часть 3</small></a>
+        <a href="#obem">Объём<small>Часть 4</small></a>
+        <a href="#upakovka">Название и упаковка<small>Часть 5</small></a>
+        <a href="#cena">Цена<small>Часть 6</small></a>
+      </div>
+    </section>
+
+    <!-- ===== ЧАСТЬ 1 ===== -->
+    <section class="sec" id="glavnoe">
+      <div class="part-label"><span class="num">Часть 1</span></div>
+      <h2 class="sec-title">🧠 Главное про мини-продукт</h2>
+      <p class="sec-intro">Три вещи, без которых мини-продукт не работает. Если хотя бы одной нет, продукт либо не покупают, либо покупают и больше никогда не возвращаются.</p>
+
+      <div class="tabs" data-tabs>
+        <div class="tabs__list" role="tablist" aria-label="Три главные вещи">
+          <button class="tab" role="tab" id="g-tab-1" aria-controls="g-p-1" aria-selected="true"><span class="tn">1</span>Узкий, а не маленький</button>
+          <button class="tab" role="tab" id="g-tab-2" aria-controls="g-p-2" aria-selected="false" tabindex="-1"><span class="tn">2</span>Больше, чем заплатил</button>
+          <button class="tab" role="tab" id="g-tab-3" aria-controls="g-p-3" aria-selected="false" tabindex="-1"><span class="tn">3</span>Двигает к основному</button>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="g-p-1" aria-labelledby="g-tab-1">
+          <h4>1️⃣ Это УЗКИЙ продукт, а не маленький</h4>
+          <p>Это главная ошибка, из-за которой мини-продукты не покупают. Человек берёт свою большую программу и обрезает её до трёх уроков. Получается обрубок, в котором ничего не доведено до конца.</p>
+          <div class="co co--green co--lead"><div class="co__ico">🔥</div><div class="co__body"><p><b>Мини-продукт это не десять процентов от большой темы, а сто процентов от маленькой.</b></p></div></div>
+          <div class="pairs">
+            <div class="pair"><div class="pair__n">❌ Плохо</div><p class="pair__plain">«мини-курс по продвижению, три урока из двенадцати». Человек видит, что ему отдали кусок, и чувствует себя обделённым.</p></div>
+            <div class="pair pair--good"><div class="pair__n">✅ Хорошо</div><p class="pair__plain">«всё про первые 100 подписчиков, от и до». Тема маленькая, но внутри неё нет ни одной дыры.</p></div>
+          </div>
+          <p>Узкость берётся не из вашего желания сэкономить силы, а из конкретного затыка клиента. Человек идёт к своей цели и во что-то упирается. Вот это место и есть граница вашего мини-продукта.</p>
+          <div class="co co--blue"><div class="co__ico">💡</div><div class="co__body"><p>Из этого следует важное: объём может быть большим. Слово «мини» относится к теме, а не к количеству материала.</p></div></div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="g-p-2" aria-labelledby="g-tab-2" hidden>
+          <h4>2️⃣ Человек должен ощутить, что получил больше, чем заплатил</h4>
+          <p>Это самая важная мысль во всём плейбуке.</p>
+          <p>Мини-продукт продаётся не ради денег. Деньги там маленькие. Он продаётся ради одного конкретного чувства у человека после покупки.</p>
+          <div class="co co--yellow co--lead"><div class="co__ico">⭐</div><div class="co__body">
+            <p><b>Цель: человек закрывает продукт с мыслью «блин, это стоит гораздо дороже, чем я отдал».</b></p>
+            <p>Не «нормально», не «оказалось полезно», а именно ощущение несправедливо выгодной сделки.</p>
+          </div></div>
+          <p><b>Почему это так важно.</b> Покупая мини-продукт, человек первый раз проверяет вас деньгами. Если он получил ровно на свои деньги, он вас просто забудет. Если он получил в разы больше, включается благодарность и доверие, и вторая покупка, уже на большую сумму, даётся ему в разы легче.</p>
+          <p><b>Как этого добиться на практике.</b></p>
+          <div class="el"><div class="el__n">1</div><div><p>Снимайте с человека работу, а не давайте знание. Знание стоит дешёво, потому что применять его всё равно ему. Готовая вещь стоит дорого.</p></div></div>
+          <div class="el"><div class="el__n">2</div><div><p>Добавляйте слои. Основной массив, плюс второй инструмент, плюс разбор ошибок, плюс бонус, которого не ждали.</p></div></div>
+          <div class="el"><div class="el__n">3</div><div><p>Называйте альтернативу. Человек не умеет оценивать вашу работу в абсолюте, он сравнивает. Дайте ему то, с чем сравнить.</p></div></div>
+          <p><b>Главный вопрос перед тем, как что-то делать:</b></p>
+          <div class="co co--brown"><div class="co__ico">❓</div><div class="co__body">
+            <p>Какое конкретное облегчение человек получит, когда закончит потреблять этот продукт?</p>
+            <p>Что конкретно появится у него на руках или что он перестанет делать?</p>
+          </div></div>
+          <p>Если ответ звучит как «он будет лучше понимать тему», мини-продукта нет. Есть лекция. Ответ должен звучать как «у него появится готовый X», «он перестанет делать Y», «он за вечер закроет Z, на которое тратил неделю».</p>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="g-p-3" aria-labelledby="g-tab-3" hidden>
+          <h4>3️⃣ Он двигает к основному продукту, а не заменяет его</h4>
+          <p>Мини-продукт снимает один затык. Снятый затык обнажает следующий, и вот на нём уже стоит основной продукт.</p>
+          <p><b>Две крайности, которых нужно избежать.</b></p>
+          <div class="pairs">
+            <div class="pair"><div class="pair__n">❌ Крайность 1</div><p class="pair__plain">Если после мини-продукта человеку больше ничего не нужно, вы продали свой основной продукт за две тысячи.</p></div>
+            <div class="pair"><div class="pair__n">❌ Крайность 2</div><p class="pair__plain">Если после мини-продукта ничего не изменилось, вы продали воздух и потеряли доверие навсегда.</p></div>
+          </div>
+          <div class="co co--green"><div class="co__ico">✅</div><div class="co__body"><p><b>Рабочая середина:</b> человек сдвинулся по-настоящему и увидел, что дальше без системы не вытянет.</p></div></div>
+          <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p>Быстрый результат за один-три дня, но большая проблема специально не закрыта целиком, чтобы остался мотив идти дальше.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ЧАСТЬ 2 ===== -->
+    <section class="sec" id="tema">
+      <div class="part-label"><span class="num">Часть 2</span></div>
+      <h2 class="sec-title">🎯 Тема: где её брать</h2>
+      <div class="co co--green co--lead">
+        <div class="co__ico">🔥</div>
+        <div class="co__body">
+          <p><b>Успех мини-продукта на 99 процентов это правильная тема и название. Всё остальное вторично.</b></p>
+          <p>Если вы попали в тему, люди покупают почти не раздумывая, импульсом, прямо по названию, даже толком не изучив вас.</p>
+        </div>
+      </div>
+
+      <div class="tools"><button class="tool-btn" type="button" data-expand="tema">Развернуть всё</button></div>
+      <div data-accs="tema">
+        <details class="acc" id="tema-zatyk" open>
+          <summary>Тема это затык, а не цель</summary>
+          <div class="acc__body">
+            <p>Человек идёт к большой цели, например научиться вести блог и зарабатывать на нём. Путь к этой цели не прямой, он весь в преградах. Вот эти преграды и есть ваши темы.</p>
+            <p><b>Тупой пример для понимания.</b></p>
+            <div class="pairs">
+              <div class="pair"><div class="pair__n">❌ Не затык</div><p class="pair__plain">«Как в целом развивать личный бренд» это не затык, это размытая цель на годы.</p></div>
+              <div class="pair pair--good"><div class="pair__n">✅ Затык</div><p class="pair__plain">А «что писать в первых постах, чтобы канал не выглядел пустым» это затык, который болит сегодня.</p></div>
+            </div>
+            <div class="co co--blue"><div class="co__ico">💡</div><div class="co__body"><p><b>Боль это состояние, затык это конкретное место, где человек встал.</b> Продаётся только затык.</p></div></div>
+          </div>
+        </details>
+
+        <details class="acc" id="tema-algoritm">
+          <summary>Алгоритм поиска темы</summary>
+          <div class="acc__body">
+            <div class="el"><div class="el__n">1</div><div><p class="el__t">Сформулируйте цель клиента.</p><p>Куда он идёт, его словами. Не проблему, а именно цель.</p></div></div>
+            <div class="el"><div class="el__n">2</div><div><p class="el__t">Выпишите максимум затыков.</p><p>Всё, обо что человек спотыкается на этом пути. Не фильтруя и не категоризируя. Хороший список это 15-20 пунктов, а не три.</p></div></div>
+            <div class="el"><div class="el__n">3</div><div><p class="el__t">Выберите приоритетные.</p><p>Либо один очень значительный затык, либо связку из нескольких, которые вместе заметно двигают человека вперёд.</p></div></div>
+            <div class="el" id="oblegchenie"><div class="el__n">4</div><div><p class="el__t">Сформулируйте облегчение.</p><p>Допишите фразу: «после этого продукта человек перестанет ... и сможет ...». Не дописывается конкретикой, значит затык выбран неудачно.</p></div></div>
+
+            <div class="builder" id="relief">
+              <p class="builder__t">✍️ Допишите фразу про свой продукт</p>
+              <p class="builder__s">Пишите конкретно, своими словами. Фраза сохранится в этом браузере.</p>
+              <label class="fld"><span>После этого продукта человек перестанет…</span><input type="text" data-r="stop" placeholder="например: тратить вечер на каждый пост"></label>
+              <label class="fld"><span>…и сможет…</span><input type="text" data-r="can" placeholder="например: выкладывать пост за 15 минут по готовой формуле"></label>
+              <p class="verdict" id="reliefOut" aria-live="polite">Заполните оба поля.</p>
+            </div>
+
+            <div class="co"><div class="co__ico">💡</div><div class="co__body"><p><b>Связка сильнее одиночного затыка.</b> Она даёт ощущение системы, а не разовой подсказки, и позволяет поднять цену.</p></div></div>
+          </div>
+        </details>
+
+        <details class="acc" id="tema-gde">
+          <summary>Где искать затыки живьём</summary>
+          <div class="acc__body">
+            <div class="grid2">
+              <div class="card"><p class="card__t">💬 Ваша переписка</p><p>В собственной переписке и в вопросах на первых консультациях. Это самый честный источник.</p></div>
+              <div class="card"><p class="card__t">👀 Комментарии у конкурентов</p><p>В комментариях под практическим контентом конкурентов, а не под мотивационным.</p></div>
+              <div class="card"><p class="card__t">👥 Чаты и сообщества</p><p>В тематических чатах и сообществах, где люди пишут «а кто-нибудь сталкивался с...».</p></div>
+            </div>
+            <div class="co co--yellow"><div class="co__ico">⭐</div><div class="co__body"><p>Человек, который написал вам «я попробовал вот так, но получилось вот это», это готовая тема и готовый портрет покупателя одновременно.</p></div></div>
+          </div>
+        </details>
+
+        <details class="acc" id="tema-ne-goditsya">
+          <summary>Что не годится в мини-продукт</summary>
+          <div class="acc__body">
+            <div class="co co--red">
+              <div class="co__ico">⚠️</div>
+              <div class="co__body">
+                <p><b>Затык, который решается одной фразой.</b> Это контент, а не продукт.</p>
+                <p><b>Затык, который человек не осознаёт.</b> Придётся сначала объяснять, что проблема есть, а в платном продукте на это нет времени.</p>
+                <p><b>Затык, решение которого закрывает цель целиком.</b> Тогда основной продукт покупать незачем.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== ЧАСТЬ 3 ===== -->
+    <section class="sec" id="formaty">
+      <div class="part-label"><span class="num">Часть 3</span></div>
+      <h2 class="sec-title">🧰 Форматы</h2>
+      <p class="sec-intro">Формат подбирается под затык, а не под привычку. Ниже шесть рабочих форматов.</p>
+
+      <div class="tabs" data-tabs id="fTabs">
+        <div class="tabs__list" role="tablist" aria-label="Шесть форматов">
+          <button class="tab" role="tab" id="f-tab-1" aria-controls="f-p-1" aria-selected="true"><span class="tn">1</span>Диагностика</button>
+          <button class="tab" role="tab" id="f-tab-2" aria-controls="f-p-2" aria-selected="false" tabindex="-1"><span class="tn">2</span>Мини-услуга</button>
+          <button class="tab" role="tab" id="f-tab-3" aria-controls="f-p-3" aria-selected="false" tabindex="-1"><span class="tn">3</span>Разбор кейса</button>
+          <button class="tab" role="tab" id="f-tab-4" aria-controls="f-p-4" aria-selected="false" tabindex="-1"><span class="tn">4</span>Воркшоп</button>
+          <button class="tab" role="tab" id="f-tab-5" aria-controls="f-p-5" aria-selected="false" tabindex="-1"><span class="tn">5</span>Интенсив</button>
+          <button class="tab" role="tab" id="f-tab-6" aria-controls="f-p-6" aria-selected="false" tabindex="-1"><span class="tn">6</span>База инструментов</button>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="f-p-1" aria-labelledby="f-tab-1">
+          <h4>1. Живая диагностика с планом</h4>
+          <p class="field"><span class="field__k">📝 Что это</span>Встреча один на один, где вы не решаете задачу, а ставите точный диагноз и отдаёте план действий. Человек приходит со своей ситуацией, уходит с пониманием, где именно у него сломано и что делать первым.</p>
+          <p class="field"><span class="field__k">💪🏻 Чем силён</span>Человек годами ходит вокруг проблемы, а вы за сорок минут называете, где она сидит. Экономия времени измеряется месяцами. Плюс это единственный недорогой формат, где он получает ответ про себя, а не про абстрактного клиента.</p>
+          <p class="field"><span class="field__k">💸 Как ведёт к основному продукту</span>Диагноз поставлен, план есть, и человек видит его объём. Дальше либо делать самому месяцами, либо взять сопровождение. Берите этот формат, только если основной продукт дорогой, иначе ваше время не окупится.</p>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Примеры</span>
+            <p class="quote">«Диагностика блога за 40 минут: находим, на каком шаге вы теряете подписчиков, и собираем план на месяц»</p>
+            <p class="quote">«Разбор питания: за 45 минут находим, почему вес стоит, и я отдаю план на две недели»</p>
+            <p class="quote">«Экспресс-аудит квартиры перед ремонтом: за час проходим по планировке и находим решения, которые съедят бюджет»</p>
+          </div></div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="f-p-2" aria-labelledby="f-tab-2" hidden>
+          <h4>2. Мини-услуга под ключ в маленьком объёме</h4>
+          <p class="field"><span class="field__k">📝 Что это</span>Вы делаете за человека один маленький кусок своей основной работы: одну карусель, пять хуков, шапку профиля, один экран дизайна. Ему ничего не нужно учить и делать самому, он сразу получает готовый результат.</p>
+          <p class="field"><span class="field__k">💪🏻 Чем силён</span>Самый короткий путь к «вау». Человек видит ваше качество не на чужих кейсах, а на своём собственном проекте. Барьера «а вдруг я не справлюсь» нет вообще, потому что делать ему ничего не нужно.</p>
+          <p class="field"><span class="field__k">💸 Как ведёт к основному продукту</span>Готовый кусок сразу показывает разрыв: одна карусель сделана красиво, а весь остальной профиль нет. И вы уже проверены в деле, доверие к результату есть.</p>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Примеры</span>
+            <p class="quote">«Напишу 5 хуков под ваши Reels: присылаете тему, через два дня забираете»</p>
+            <p class="quote">«Соберу шапку профиля, которая объясняет, чем вы полезны, за один день»</p>
+            <p class="quote">«Один экран вашего сайта в моём дизайне, прежде чем заказывать весь»</p>
+            <p class="quote">«Проверю один ваш договор и верну с правками и комментариями»</p>
+          </div></div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="f-p-3" aria-labelledby="f-tab-3" hidden>
+          <h4>3. Кейс или разбор со всеми реальными цифрами</h4>
+          <p class="field"><span class="field__k">📝 Что это</span>Вы берёте реальный случай и разбираете его от и до: что было в начале, что именно делали по шагам, почему это сработало и как человеку повторить у себя. Это не «мой красивый кейс, смотрите какой я молодец», а полноценный разбор с методологией, чтобы человек понял, как приложить это к своей ситуации.</p>
+          <p class="field"><span class="field__k">💪🏻 Чем силён</span>Одновременно и доказательство, что метод работает, и инструкция, как его повторить. Два в одном, поэтому воспринимается очень весомо за свои деньги.</p>
+          <p class="field"><span class="field__k">💸 Как ведёт к основному продукту</span>Человек видит систему, но видит и то, сколько в ней нюансов. Повторить один в один по разбору сложно, нужна адаптация под себя, а это уже ваша работа.</p>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Примеры</span>
+            <p class="quote">«Как клиентка вышла с нуля на 12 заявок в месяц: полный разбор по шагам с цифрами и скриншотами»</p>
+            <p class="quote">«Ремонт двушки за 1,8 млн вместо 2,6: все решения, где сэкономили и где нельзя было»</p>
+            <p class="quote">«Как мы вывели канал на 4000 подписчиков за два месяца: все посты, все цифры, все провальные гипотезы тоже»</p>
+          </div></div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="f-p-4" aria-labelledby="f-tab-4" hidden>
+          <h4>4. Воркшоп или мастер-класс</h4>
+          <p class="field"><span class="field__k">📝 Что это</span>Короткое обучение под одну задачу, живое или в записи. Полтора-три часа, один блок, один результат на выходе.</p>
+          <p class="field"><span class="field__k">💪🏻 Чем силён</span>Создаёт эффект события и собранного внимания. Человек не откладывает на потом, потому что есть время и дата. И доходит до результата за короткий срок, потому что вы держите рамку.</p>
+          <p class="field"><span class="field__k">💸 Как ведёт к основному продукту</span>Человек проходит один блок из вашей большой системы и видит, что это работает. Дальше он хочет остальные блоки, и уже не в записи, а с вами.</p>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Примеры</span>
+            <p class="quote">«Мастер-класс: собираем вашу первую мини-воронку за 2 часа»</p>
+            <p class="quote">«Как снимать Reels на телефон: 2 часа, и вы снимаете первый ролик прямо на занятии»</p>
+            <p class="quote">«Воркшоп по разбору анализов: за 2 часа научитесь читать свои показатели»</p>
+          </div></div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="f-p-5" aria-labelledby="f-tab-5" hidden>
+          <h4>5. Интенсив с готовым результатом на выходе</h4>
+          <p class="field"><span class="field__k">📝 Что это</span>Несколько дней работы, где человек делает руками под вашим присмотром и доходит до конкретного артефакта. В отличие от воркшопа здесь есть домашние задания и обратная связь между днями.</p>
+          <p class="field"><span class="field__k">💪🏻 Чем силён</span>Человек не просто понял, а сделал. У него на руках вещь, а не конспект. Плюс несколько дней подряд он живёт в вашем поле, и это сильно поднимает доверие.</p>
+          <p class="field"><span class="field__k">💸 Как ведёт к основному продукту</span>Результат на руках это доказательство, что метод рабочий, а несколько дней рядом с вами это личное касание. Дальше человек хочет не один блок, а всё, и уже с сопровождением.</p>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Примеры</span>
+            <p class="quote">«Интенсив на 3 дня: собираем ваш первый лид-магнит от темы до готового сценария»</p>
+            <p class="quote">«Три дня на упаковку профиля: выходите с новой шапкой, закрепами и первыми пятью постами»</p>
+            <p class="quote">«Пять дней на восстановление сна: каждый день одно действие и разбор, что получилось»</p>
+          </div></div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="f-p-6" aria-labelledby="f-tab-6" hidden>
+          <h4>6. База или библиотека инструментов</h4>
+          <p class="field"><span class="field__k">📝 Что это</span>Набор готовых заготовок и протоколов, которые человек берёт и сразу применяет под себя. Шаблон продающего поста, шаблон сметы, скрипт звонка, форма договора. Плюс чёткие последовательности действий на конкретные ситуации, как протокол у врача: делай раз, два, три, получишь результат.</p>
+          <p class="field"><span class="field__k">💪🏻 Чем силён</span>Даёт результат руками почти мгновенно: вставил, подставил своё, получил. Самый быстрый путь к ощущению «работает». И это единственный формат, который можно бесконечно пополнять, не переупаковывая продукт.</p>
+          <p class="field"><span class="field__k">💸 Как ведёт к основному продукту</span>Шаблон закрывает одну ситуацию. Как только ситуация меняется, человеку нужно понимать принцип, а принцип вы даёте в большом продукте.</p>
+          <div class="co co--ex"><div class="co__ico">✅</div><div class="co__body">
+            <span class="co__k">Примеры</span>
+            <p class="quote">«50 продающих постов, которые адаптируются под вашу нишу за 10 минут»</p>
+            <p class="quote">«Пакет из 9 договоров для самозанятого плюс инструкция, что и когда отправлять»</p>
+            <p class="quote">«База из 30 скриптов для переписки: от первого сообщения до оплаты»</p>
+            <p class="quote">«Таблица расчёта сметы ремонта с формулами и подсказками, где обычно врут подрядчики»</p>
+          </div></div>
+        </div>
+      </div>
+
+      <h3 id="vybor-formata">Как выбрать формат под себя</h3>
+      <p class="hint">Нажмите на формат, и он откроется во вкладках выше.</p>
+      <div class="pick">
+        <div class="pick__row"><p class="pick__q"><b>Человек не знает как</b></p><p class="pick__a">→ <button type="button" class="fmt" data-goto="f-tab-4">воркшоп</button>, <button type="button" class="fmt" data-goto="f-tab-5">интенсив</button>, <button type="button" class="fmt" data-goto="f-tab-3">разбор кейса</button>.</p></div>
+        <div class="pick__row"><p class="pick__q"><b>Человек знает как, но нет времени</b></p><p class="pick__a">→ <button type="button" class="fmt" data-goto="f-tab-6">база инструментов</button> или <button type="button" class="fmt" data-goto="f-tab-2">мини-услуга</button>.</p></div>
+        <div class="pick__row"><p class="pick__q"><b>Человек не понимает, что именно у него сломано</b></p><p class="pick__a">→ <button type="button" class="fmt" data-goto="f-tab-1">диагностика</button>.</p></div>
+        <div class="pick__row"><p class="pick__q"><b>Основной продукт дорогой, от 100 тысяч</b></p><p class="pick__a">→ добавляйте личное касание: <button type="button" class="fmt" data-goto="f-tab-1">диагностику</button> или <button type="button" class="fmt" data-goto="f-tab-5">интенсив</button>.</p></div>
+        <div class="pick__row"><p class="pick__q"><b>Основной продукт недорогой</b></p><p class="pick__a">→ только то, что продаётся в автомате: <button type="button" class="fmt" data-goto="f-tab-6">база</button>, <button type="button" class="fmt" data-goto="f-tab-3">разбор кейса</button>, <button type="button" class="fmt" data-goto="f-tab-4">воркшоп в записи</button>.</p></div>
+      </div>
+      <div class="co co--blue"><div class="co__ico">💡</div><div class="co__body"><p><b>Закрытый канал это не формат, а место хранения.</b> Любой из этих форматов удобно отдавать через закрытый телеграм-канал: материал защищён, открывается с телефона, а вы остаётесь с покупателями на постоянной связи. Пробуйте его первым.</p></div></div>
+    </section>
+
+    <!-- ===== ЧАСТЬ 4 ===== -->
+    <section class="sec" id="obem">
+      <div class="part-label"><span class="num">Часть 4</span></div>
+      <h2 class="sec-title">📦 Объём и наполнение</h2>
+
+      <h3>Объём может быть большим, и это нормально</h3>
+      <p>Слово «мини» относится к теме, а не к количеству материала. Мини-продукт может быть на сорок страниц, на три часа видео, на сто пятьдесят промптов. Это его не портит, а усиливает, если всё внутри про одну узкую вещь.</p>
+      <div class="co"><div class="co__ico">💡</div><div class="co__body"><p><b>Но объём сам по себе не является ценностью.</b> Сто страниц воды дешевле десяти страниц, после которых человек сделал дело. Ценность создаёт полнота внутри узкой темы.</p></div></div>
+
+      <h3>Правило доведения до конца</h3>
+      <p>Внутри своей узкой темы вы обязаны дойти до результата и не оставить дыр. Если в вашем протоколе на четырнадцать дней расписаны первые пять, это не мини-продукт, это огрызок.</p>
+      <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p>Проверка: может ли человек, пройдя ваш продукт от начала до конца, получить обещанный результат, ничего больше не покупая и не догугливая? Если нет, вы не доделали.</p></div></div>
+
+      <h3>Добавки</h3>
+      <p>Основная часть отвечает за результат. Добавки отвечают за ощущение «тут в разы больше, чем я заплатил».</p>
+      <p>Одна-две добавки усиливают. Пять превращают продукт в кашу, где непонятно, что главное.</p>
+      <div class="co co--green"><div class="co__ico">🔥</div><div class="co__body"><p><b>Правило:</b> человек должен уметь пересказать другу одной фразой, что он купил.</p></div></div>
+    </section>
+
+    <!-- ===== ЧАСТЬ 5 ===== -->
+    <section class="sec" id="upakovka">
+      <div class="part-label"><span class="num">Часть 5</span></div>
+      <h2 class="sec-title">🏷 Название и упаковка</h2>
+
+      <div class="tools"><button class="tool-btn" type="button" data-expand="up">Развернуть всё</button></div>
+      <div data-accs="up">
+        <details class="acc" id="up-gaid" open>
+          <summary>Забудьте слова «гайд» и «чек-лист»</summary>
+          <div class="acc__body">
+            <div class="co co--red"><div class="co__ico">⚠️</div><div class="co__body"><p><b>За гайд платить жалко, а за нормальный продукт нет.</b></p></div></div>
+            <p>Эти слова кричат «здесь дешёвая бесплатная раздатка», и человек снижает ценность ещё до того, как посмотрел содержимое.</p>
+            <p><b>Меняйте на слова, которые звучат как продукт:</b></p>
+            <div class="tags"><span>инструкция</span><span>разбор</span><span>протокол</span><span>интенсив</span><span>набор</span><span>система</span><span>методичка</span><span>сборник</span></div>
+          </div>
+        </details>
+
+        <details class="acc" id="up-nazvanie">
+          <summary>Название бьёт в результат и срок и звучит не как у всех</summary>
+          <div class="acc__body">
+            <div class="pairs">
+              <div class="pair"><div class="pair__n">❌ Уныло и бесплатно</div><p class="pair__plain">«Чек-лист по запуску канала» звучит уныло и бесплатно.</p></div>
+              <div class="pair pair--good"><div class="pair__n">✅ Хочется купить</div><p class="pair__plain">«Протокол первых 72 часов: как оживить мёртвый канал и получить первые заявки» звучит как продукт, который хочется купить.</p></div>
+            </div>
+            <p>Тот же смысл, но появились конкретный результат, срок и чуть необычное живое слово.</p>
+            <div class="co"><div class="co__ico">💡</div><div class="co__body"><p>Не переусердствуйте с креативом до непонятности: человек должен сразу понимать, что получит. Золотая середина это понятно, конкретно и чуть ярче, чем у всех.</p></div></div>
+          </div>
+        </details>
+
+        <details class="acc" id="up-skelet">
+          <summary>Скелет упаковки: пять элементов</summary>
+          <div class="acc__body">
+            <p>Не нужен лендинг. Нужна небольшая страница-описание, на которой человек ещё до оплаты почувствует, что получает гораздо больше, чем платит.</p>
+
+            <div class="el"><div class="el__n">1</div><div>
+              <p class="el__t">Заголовок: результат и число</p>
+              <p>Первое, что видит человек. Число даёт ощущение объёма, конкретный результат даёт понять, ради чего платить.</p>
+              <ul class="tpl"><li><code>[Число или объём] + [что это] + для [конкретный результат] + даже если [главное возражение]</code><button class="copy" type="button">Копировать</button></li></ul>
+            </div></div>
+
+            <div class="el"><div class="el__n">2</div><div>
+              <p class="el__t">Подзаголовок: обещание со сроком</p>
+              <p>Одна-две строки, которые разворачивают обещание. Срок снимает страх «это надолго».</p>
+              <ul class="tpl"><li><code>[Что это за продукт], который [результат] за [срок], без [того, чего человек боится]</code><button class="copy" type="button">Копировать</button></li></ul>
+            </div></div>
+
+            <div class="el"><div class="el__n">3</div><div>
+              <p class="el__t">Буллеты: раскрытие объёма слоями</p>
+              <p>Сердце описания. Четыре-шесть пунктов. В каждом польза плюс формат, везде где можно числа. Один пункт не впечатляет, а пять слоёв подряд создают эффект горы.</p>
+              <div class="co co--green"><div class="co__ico">🔥</div><div class="co__body"><p>Порядок слоёв: основной массив → второй инструмент → третий инструмент или разбор → разбор типичных ошибок → неожиданный бонус → где всё лежит и в каком виде</p></div></div>
+            </div></div>
+
+            <div class="el"><div class="el__n">4</div><div>
+              <p class="el__t">Снятие возражений внутри описания</p>
+              <p>Не отдельный блок, а вплетение в заголовок, подзаголовок и буллеты: «даже если нет генетики», «без диет», «даже если вы не умеете писать», «без опыта и бюджета».</p>
+            </div></div>
+
+            <div class="el"><div class="el__n">5</div><div>
+              <p class="el__t">Финальная строка про выгоду</p>
+              <p>Одно предложение, которое сравнивает цену с реальной ценностью и добивает мысль «грех не купить».</p>
+              <ul class="tpl">
+                <li><code>«Одна [дорогая альтернатива] стоит дороже, чем весь этот [продукт]»</code><button class="copy" type="button">Копировать</button></li>
+                <li><code>«Дешевле одной [консультации], а работать начинаете сразу»</code><button class="copy" type="button">Копировать</button></li>
+              </ul>
+            </div></div>
+          </div>
+        </details>
+
+        <details class="acc" id="up-shablon">
+          <summary>Пустой шаблон для заполнения</summary>
+          <div class="acc__body">
+            <div class="blank">
+              <p><i>(строка контекста, по желанию: для [кого], [где применяется])</i></p>
+              <p><b>[Число или объём] [что это] для [конкретный результат], даже если [возражение]</b></p>
+              <p>[Что это за продукт], который [результат] за [срок], без [чего боятся].</p>
+              <ul>
+                <li>[Основной массив: сколько и чего, плюс формат]</li>
+                <li>[Второй инструмент, усиливающий основное]</li>
+                <li>[Третий инструмент или разбор]</li>
+                <li>[Разбор типичных ошибок]</li>
+                <li>[Неожиданный бонус]</li>
+                <li>[Где лежит и в каком виде]</li>
+              </ul>
+              <p>[Финальная строка про выгоду: сравнение цены с реальной ценностью]</p>
+              <button class="tool-btn" type="button" id="copyBlank">Копировать шаблон</button>
+            </div>
+
+            <div class="builder" id="konstruktor">
+              <p class="builder__t">🧩 Конструктор описания</p>
+              <p class="builder__s">Заполните поля, справа соберётся готовое описание. Его можно скопировать. Всё сохраняется в этом браузере.</p>
+              <div class="kgrid">
+                <div class="kform">
+                  <label class="fld"><span>Строка контекста, по желанию: для кого, где применяется</span><input type="text" data-k="ctx" placeholder="для Telegram, Instagram, ВК"></label>
+                  <p class="kgroup">Заголовок</p>
+                  <label class="fld"><span>Число или объём</span><input type="text" data-k="num" placeholder="90 готовых"></label>
+                  <label class="fld"><span>Что это</span><input type="text" data-k="what" placeholder="продающих постов"></label>
+                  <label class="fld"><span>Конкретный результат (после «для»)</span><input type="text" data-k="res" placeholder="заявок без копирайтера"></label>
+                  <label class="fld"><span>Возражение (после «даже если»)</span><input type="text" data-k="obj" placeholder="вы совсем не умеете писать"></label>
+                  <p class="kgroup">Подзаголовок</p>
+                  <label class="fld"><span>Что это за продукт</span><input type="text" data-k="prod" placeholder="Готовый арсенал текстов"></label>
+                  <label class="fld"><span>Результат (после «который»)</span><input type="text" data-k="res2" placeholder="приводит первых клиентов"></label>
+                  <label class="fld"><span>Срок (после «за»)</span><input type="text" data-k="term" placeholder="две недели"></label>
+                  <label class="fld"><span>Чего боятся (после «без»)</span><input type="text" data-k="fear" placeholder="мучений над каждым постом"></label>
+                  <p class="kgroup">Буллеты</p>
+                  <label class="fld"><span>Основной массив: сколько и чего, плюс формат</span><input type="text" data-k="b1"></label>
+                  <label class="fld"><span>Второй инструмент, усиливающий основное</span><input type="text" data-k="b2"></label>
+                  <label class="fld"><span>Третий инструмент или разбор</span><input type="text" data-k="b3"></label>
+                  <label class="fld"><span>Разбор типичных ошибок</span><input type="text" data-k="b4"></label>
+                  <label class="fld"><span>Неожиданный бонус</span><input type="text" data-k="b5"></label>
+                  <label class="fld"><span>Где лежит и в каком виде</span><input type="text" data-k="b6"></label>
+                  <p class="kgroup">Финал</p>
+                  <label class="fld"><span>Финальная строка про выгоду</span><input type="text" data-k="fin" placeholder="Дешевле одной консультации, а работать начинаете сразу"></label>
+                </div>
+                <div class="kprev">
+                  <div class="kprev__card" id="kPreview" aria-live="polite"></div>
+                  <div class="kprev__btns">
+                    <button class="tool-btn tool-btn--lime" type="button" id="kCopy">Копировать описание</button>
+                    <button class="tool-btn" type="button" id="kClear">Очистить</button>
+                  </div>
+                  <p class="verdict" id="kWarn"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="up-primery">
+          <summary>🔥 Примеры упаковки целиком</summary>
+          <div class="acc__body">
+            <div class="tabs" data-tabs>
+              <div class="tabs__list" role="tablist" aria-label="Примеры упаковки">
+                <button class="tab" role="tab" id="e-tab-1" aria-controls="e-p-1" aria-selected="true">Маркетинг</button>
+                <button class="tab" role="tab" id="e-tab-2" aria-controls="e-p-2" aria-selected="false" tabindex="-1">Фитнес</button>
+                <button class="tab" role="tab" id="e-tab-3" aria-controls="e-p-3" aria-selected="false" tabindex="-1">Психолог</button>
+                <button class="tab" role="tab" id="e-tab-4" aria-controls="e-p-4" aria-selected="false" tabindex="-1">Продажи</button>
+              </div>
+              <div class="tabpanel" role="tabpanel" id="e-p-1" aria-labelledby="e-tab-1">
+                <div class="pcard">
+                  <p class="pcard__niche">МАРКЕТИНГ И КОПИРАЙТИНГ</p>
+                  <p class="pcard__ctx">(для Telegram, Instagram, ВК, прогревов и постов в любых соцсетях)</p>
+                  <p class="pcard__t">90 готовых продающих постов по 17 формулам копирайтинга, даже если вы совсем не умеете писать</p>
+                  <p class="pcard__s">Готовый арсенал текстов, который приводит клиентов и продаёт быстро, без копирайтера и без мучений над каждым постом.</p>
+                  <ul>
+                    <li>90 полноценных продающих постов, по 3-5 примеров из разных ниш на каждую формулу: берёте и подставляете своё</li>
+                    <li>100 схем цепких заголовков и 300+ примеров, которые заставляют открыть и дочитать пост</li>
+                    <li>25 триггерных тем для постов, прогревов и сценариев, которые разбудят даже мёртвую аудиторию</li>
+                    <li>Разбор ошибок, из-за которых посты не продают, хотя написаны вроде бы правильно</li>
+                    <li>Бонус: готовый контент-план под любую нишу</li>
+                    <li>Всё в закрытом канале, открываете с телефона и берёте нужный пост за минуту</li>
+                  </ul>
+                  <p class="pcard__fin">Одна консультация копирайтера по одной формуле стоит дороже, чем весь этот сборник целиком.</p>
+                </div>
+              </div>
+              <div class="tabpanel" role="tabpanel" id="e-p-2" aria-labelledby="e-tab-2" hidden>
+                <div class="pcard">
+                  <p class="pcard__niche">ФИТНЕС</p>
+                  <p class="pcard__ctx">(для дома и зала, без тренера)</p>
+                  <p class="pcard__t">25+ упражнений для упругой попы, даже если у вас нет генетики</p>
+                  <p class="pcard__s">Готовая система тренировок, которая включает именно ягодицы и убирает эффект плоской попы за три недели, без штанги и без зала.</p>
+                  <ul>
+                    <li>25+ упражнений с видео-разбором техники, чтобы работали ягодицы, а не спина и колени</li>
+                    <li>3 готовых плана под ваш уровень: новичок, средний, продвинутый. Всего 20 минут в день</li>
+                    <li>Разбор 7 ошибок, из-за которых попа не растёт, даже если вы качаете её годами</li>
+                    <li>Мини-гид по питанию: что есть, чтобы мышцы росли, без жёстких диет</li>
+                    <li>Всё лежит в закрытом канале, занимаетесь прямо с телефона и возвращаетесь когда удобно</li>
+                  </ul>
+                  <p class="pcard__fin">Один месяц с тренером стоит как десять таких систем, а результат вы получаете сами и навсегда.</p>
+                </div>
+              </div>
+              <div class="tabpanel" role="tabpanel" id="e-p-3" aria-labelledby="e-tab-3" hidden>
+                <div class="pcard">
+                  <p class="pcard__niche">ПСИХОЛОГ, ПАНИЧЕСКИЕ АТАКИ</p>
+                  <p class="pcard__t">Как остановить паническую атаку за 5 минут и перестать их бояться</p>
+                  <p class="pcard__s">Пошаговая система, которая помогает погасить приступ прямо в моменте и снизить частоту атак за две недели, без таблеток и без бесполезного «просто успокойся».</p>
+                  <ul>
+                    <li>Экстренный протокол на момент атаки: что делать по шагам в первые 5 минут, когда накрывает и кажется, что теряешь контроль</li>
+                    <li>4 техники дыхания и заземления, которые реально прерывают приступ, а не отвлекают на пару секунд</li>
+                    <li>Простое объяснение, что происходит с телом во время атаки и почему это не опасно. Одно это понимание уже заметно снижает страх</li>
+                    <li>Карта личных триггеров: как вычислить, что запускает именно ваши атаки</li>
+                    <li>Аудиозапись для ночных атак: включаете и следуете за голосом, когда накрыло в три часа ночи</li>
+                    <li>План на 14 дней, чтобы снизить частоту приступов и вернуть ощущение контроля</li>
+                    <li>Всё в закрытом канале и всегда под рукой в телефоне, в том числе в ту самую минуту</li>
+                  </ul>
+                  <p class="pcard__fin">Дешевле одной консультации, а помощь всегда с вами в кармане, а не по записи через неделю.</p>
+                </div>
+              </div>
+              <div class="tabpanel" role="tabpanel" id="e-p-4" aria-labelledby="e-tab-4" hidden>
+                <div class="pcard">
+                  <p class="pcard__niche">ЭКСПЕРТ ПО ПРОДАЖАМ, СКРИПТЫ ПЕРЕПИСКИ</p>
+                  <p class="pcard__t">47 готовых скриптов, которые закрывают клиента в переписке</p>
+                  <p class="pcard__s">Готовые фразы на каждый этап диалога, чтобы доводить людей до оплаты, даже если вы ненавидите продавать и боитесь показаться навязчивым.</p>
+                  <ul>
+                    <li>47 скриптов на все ключевые ситуации: первый ответ, презентация цены, ответ на «дорого», «я подумаю», «напишу позже»</li>
+                    <li>Готовые связки на каждое возражение: копируете, подставляете своё, отправляете</li>
+                    <li>Шаблон первого сообщения, после которого человек не пропадает, а отвечает</li>
+                    <li>Разбор 5 фраз, которые убивают продажу. Вы говорите их каждый день и не замечаете</li>
+                    <li>Всё в закрытом канале: открыли во время переписки и подсмотрели нужную фразу</li>
+                  </ul>
+                  <p class="pcard__fin">Один закрытый клиент отбивает стоимость этого набора в сто раз.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="acc" id="up-princip">
+          <summary>Что общего во всех примерах, забирайте как принцип</summary>
+          <div class="acc__body">
+            <div class="el"><div class="el__n">1</div><div><p><b>Число в заголовке и конкретный результат.</b> 90 постов, 25+ упражнений, 47 скриптов, 5 минут, 14 дней. Цифра и срок сразу дают ощущение объёма и обозримости.</p></div></div>
+            <div class="el"><div class="el__n">2</div><div><p><b>Раскрытие объёма через перечисление.</b> Не одно «вот вам постов», а слои: посты, плюс заголовки, плюс темы, плюс контент-план, плюс бонус. Каждая строчка добавляет ценности, в сумме кажется, что внутри очень много.</p></div></div>
+            <div class="el"><div class="el__n">3</div><div><p><b>Показан формат.</b> Видео-разборы, аудио, шаблоны, закрытый канал. Человек видит, что это рабочие инструменты, а не просто текст.</p></div></div>
+            <div class="el"><div class="el__n">4</div><div><p><b>Снятие возражения прямо в описании.</b> «Даже если нет генетики», «даже если не умеете писать», «без диет и силы воли».</p></div></div>
+            <div class="el"><div class="el__n">5</div><div><p><b>Финальная строка про выгоду.</b> Одна фраза, которая сравнивает цену с реальной ценностью.</p></div></div>
+            <div class="co co--yellow"><div class="co__ico">⭐</div><div class="co__body"><p><b>Главное: на маленькой странице вы должны так раскрыть объём и фишки, чтобы человек ещё до оплаты почувствовал, что берёт гораздо больше, чем отдаёт.</b></p></div></div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== ЧАСТЬ 6 ===== -->
+    <section class="sec" id="cena">
+      <div class="part-label"><span class="num">Часть 6</span></div>
+      <h2 class="sec-title">💸 Цена</h2>
+      <div class="price-scale" aria-hidden="true">
+        <div class="price-scale__bar"><span class="z z--low">ниже 500</span><span class="z z--ok">500-3000</span><span class="z z--high">выше 3000</span></div>
+      </div>
+      <p><b>Вилка 500-3000 рублей.</b> Ниже пятисот продукт воспринимается несерьёзно. Выше трёх тысяч решение перестаёт быть импульсным и требует полноценного прогрева.</p>
+      <p><b>Ценность должна быть в разы выше цены.</b> Человек должен подумать «за эти деньги это неприлично дёшево». Не «ну ладно, нормально», а именно неприлично.</p>
+
+      <h3 id="alternativa">Как показать ценность: назовите альтернативу</h3>
+      <p>Человек не умеет оценивать вашу работу в абсолюте. Он сравнивает. Дайте ему то, с чем сравнить.</p>
+      <div class="pairs">
+        <div class="pair"><div class="pair__n">❌ Без сравнения</div><p class="pair__plain">«Пакет из 9 договоров за 1900»</p></div>
+        <div class="pair pair--good"><div class="pair__n">✅ С альтернативой</div><p class="pair__plain">«Юрист берёт от 8 тысяч за один договор. Здесь девять, за 1900»</p></div>
+        <div class="pair"><div class="pair__n">❌ Без сравнения</div><p class="pair__plain">«Ассистент для постов за 2500»</p></div>
+        <div class="pair pair--good"><div class="pair__n">✅ С альтернативой</div><p class="pair__plain">«Копирайтер берёт 3 тысячи за пост. Ассистент пишет сколько нужно и стоит 2500 один раз»</p></div>
+      </div>
+      <p>Альтернатива может быть в деньгах, во времени или в количестве попыток. «Я собирал это два года методом проб» это тоже альтернатива.</p>
+
+      <div class="builder" id="calc">
+        <p class="builder__t">🧮 Проверьте свою цену</p>
+        <p class="builder__s">Впишите цену мини-продукта и сколько стоит альтернатива: юрист, копирайтер, тренер, месяц самостоятельных проб.</p>
+        <div class="calc">
+          <label class="fld"><span>Цена мини-продукта, ₽</span><input type="number" inputmode="numeric" min="0" id="cPrice" placeholder="1900"></label>
+          <label class="fld"><span>Стоимость альтернативы, ₽</span><input type="number" inputmode="numeric" min="0" id="cAlt" placeholder="8000"></label>
+        </div>
+        <p class="verdict" id="cOut" aria-live="polite">Заполните оба поля.</p>
+      </div>
+    </section>
+
+    <!-- ===== ЧЕК-ЛИСТ ===== -->
+    <section class="sec" id="cheklist">
+      <div class="part-label"><span class="num">Финиш</span></div>
+      <h2 class="sec-title">🔍 Чек-лист проверки</h2>
+      <p class="sec-intro">Прогоните готовый мини-продукт по всем пунктам. Если хоть один ответ «нет», продукт недожат.</p>
+
+      <div class="score" id="score">
+        <span class="score__txt">Разделы закрыты: <b id="scoreMust">0 из 6</b></span>
+        <span class="score__bar" aria-hidden="true"><i id="scoreBar"></i></span>
+        <button class="tool-btn" type="button" id="scoreReset">Сбросить всё</button>
+        <p class="score__verdict" id="scoreVerdict" aria-live="polite">Отмечайте пункты, на которые ответ «да». Отметки сохраняются в этом браузере.</p>
+      </div>
+
+      <div id="bigChecklist">
+        <details class="cg" data-group="1" data-must="1" open>
+          <summary>По затыку<span class="gc">0/3</span></summary>
+          <div class="chk">
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Взят конкретный затык на пути к цели, а не общая боль?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Человек его осознаёт и формулирует своими словами?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Он мешает прямо сейчас, а не когда-нибудь?</span></label>
+          </div>
+        </details>
+        <details class="cg" data-group="2" data-must="1">
+          <summary>По узости<span class="gc">0/3</span></summary>
+          <div class="chk">
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Это сто процентов маленькой темы, а не десять процентов большой?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Внутри своей темы всё доведено до конца, без дыр?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Человек может получить результат, ничего больше не покупая и не догугливая?</span></label>
+          </div>
+        </details>
+        <details class="cg" data-group="3" data-must="1">
+          <summary>По ощущению «получил больше, чем заплатил»<span class="gc">0/4</span></summary>
+          <div class="chk">
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Можно одной фразой сказать, какое облегчение человек получит?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Это конкретный результат или готовая вещь, а не «лучше понимать тему»?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Есть ли слои: основное плюс добавки, а не одна голая штука?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Названа ли альтернатива, с которой человек сравнит цену?</span></label>
+          </div>
+        </details>
+        <details class="cg" data-group="4" data-must="1">
+          <summary>По движению к основному продукту<span class="gc">0/2</span></summary>
+          <div class="chk">
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">После мини-продукта у человека появляется следующий вопрос, на который отвечает основной продукт?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Он сдвинулся по-настоящему, но не закрыл цель целиком?</span></label>
+          </div>
+        </details>
+        <details class="cg" data-group="5" data-must="1">
+          <summary>По формату<span class="gc">0/2</span></summary>
+          <div class="chk">
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Формат подобран под затык, а не под привычку?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Человек получает вещь или результат, а не только объяснение?</span></label>
+          </div>
+        </details>
+        <details class="cg" data-group="6" data-must="1">
+          <summary>По названию и упаковке<span class="gc">0/7</span></summary>
+          <div class="chk">
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">В названии нет слов «гайд» и «чек-лист»?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Есть число или объём и конкретный результат?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Есть срок?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Снято главное возражение прямо в заголовке или подзаголовке?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">В буллетах раскрыт объём слоями, и в каждом есть польза плюс формат?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Есть финальная строка про выгоду?</span></label>
+            <label><input type="checkbox"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt">Звучит чуть ярче, чем у всех, но остаётся понятным с первого прочтения?</span></label>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <footer>© Dmitriymarketing School · Практикум «Антихрупкая система продаж» · Материалы только для участников</footer>
+  </main>
+</div>
+
+<a class="fab" id="fab" href="#oglavlenie"><span class="dot"></span>Оглавление</a>
+<div class="toast" id="toast" role="status" aria-live="polite">Скопировано</div>
+
+
+<script>
+(function () {
+  var root = document.documentElement;
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* ---- theme ---- */
+  function current() {
+    var t = root.getAttribute('data-theme');
+    if (t) return t;
+    return window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  function paintLabel() { var l = document.getElementById('themeLbl'); if (l) l.textContent = current() === 'dark' ? 'Светлая' : 'Тёмная'; }
+  document.getElementById('themeBtn').addEventListener('click', function () {
+    var next = current() === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next); store('dm-theme', next); paintLabel();
+  });
+  if (window.matchMedia) { var mq = matchMedia('(prefers-color-scheme: dark)'); if (mq.addEventListener) mq.addEventListener('change', paintLabel); }
+  paintLabel();
+
+  /* ---- progress + fab ---- */
+  var bar = document.getElementById('progress'), fab = document.getElementById('fab'), toc = document.getElementById('oglavlenie');
+  function onScroll() {
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+    fab.classList.toggle('show', toc.getBoundingClientRect().bottom < 0);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  /* ---- side nav active ---- */
+  var links = Array.prototype.slice.call(document.querySelectorAll('#sideNav a')), map = {};
+  links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting && map[e.target.id]) { links.forEach(function (l) { l.classList.remove('is-active'); }); map[e.target.id].classList.add('is-active'); }
+      });
+    }, { rootMargin: '-30% 0px -65% 0px' });
+    Object.keys(map).forEach(function (id) { var el = document.getElementById(id); if (el) io.observe(el); });
+  }
+
+  /* ---- open accordion when linked to ---- */
+  function openTarget(id) {
+    var el = id && document.getElementById(id);
+    if (!el) return;
+    var d = el.tagName === 'DETAILS' ? el : el.closest('details');
+    while (d) { d.open = true; d = d.parentElement && d.parentElement.closest('details'); }
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#"]');
+    if (a) openTarget(a.getAttribute('href').slice(1));
+  });
+  if (location.hash) { openTarget(location.hash.slice(1)); setTimeout(function () { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }, 50); }
+
+  /* ---- expand/collapse all ---- */
+  document.querySelectorAll('[data-expand]').forEach(function (btn) {
+    var box = document.querySelector('[data-accs="' + btn.dataset.expand + '"]');
+    var label = btn.textContent;
+    btn.addEventListener('click', function () {
+      var items = box.querySelectorAll(':scope > details.acc');
+      var anyClosed = Array.prototype.some.call(items, function (d) { return !d.open; });
+      items.forEach(function (d) { d.open = anyClosed; });
+      btn.textContent = anyClosed ? 'Свернуть всё' : label;
+    });
+  });
+
+  /* ---- tabs ---- */
+  document.querySelectorAll('[data-tabs]').forEach(function (box) {
+    var tabs = Array.prototype.slice.call(box.querySelector('.tabs__list').querySelectorAll('[role="tab"]'));
+    function select(tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute('aria-selected', on ? 'true' : 'false'); t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+      if (focus) tab.focus();
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { select(t); });
+      t.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight') { e.preventDefault(); select(tabs[(i + 1) % tabs.length], true); }
+        if (e.key === 'ArrowLeft') { e.preventDefault(); select(tabs[(i - 1 + tabs.length) % tabs.length], true); }
+      });
+    });
+  });
+
+  /* ---- copy templates ---- */
+  var toast = document.getElementById('toast'), tt;
+  function showToast() { toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(function () { toast.classList.remove('show'); }, 1400); }
+  document.querySelectorAll('.copy').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var text = b.parentElement.querySelector('code').textContent;
+      function done() { b.classList.add('ok'); b.textContent = 'Готово'; showToast(); setTimeout(function () { b.classList.remove('ok'); b.textContent = 'Копировать'; }, 1400); }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+      function fallback() { var ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch (e) {} document.body.removeChild(ta); }
+    });
+  });
+
+  /* ---- small checklists (тема, название) ---- */
+  document.querySelectorAll('[data-chk]').forEach(function (box) {
+    var key = 'dm-pb-' + box.dataset.chk;
+    var boxes = Array.prototype.slice.call(box.querySelectorAll('input[type="checkbox"]'));
+    var saved = []; try { saved = JSON.parse(store(key) || '[]') || []; } catch (e) {}
+    boxes.forEach(function (b, i) { b.checked = !!saved[i]; b.addEventListener('change', upd); });
+    box.querySelector('[data-reset]').addEventListener('click', function () { boxes.forEach(function (b) { b.checked = false; }); upd(); });
+    function upd() {
+      var n = boxes.filter(function (b) { return b.checked; }).length, all = n === boxes.length;
+      var c = box.querySelector('[data-count]'); c.textContent = n + ' из ' + boxes.length; c.classList.toggle('done', all);
+      var v = box.querySelector('[data-verdict]');
+      v.className = 'verdict' + (n === 0 ? '' : all ? ' good' : ' warn');
+      v.textContent = n === 0 ? 'Отметьте вопросы, на которые ответ «да».' : all ? box.dataset.verdictOk : box.dataset.verdictNo;
+      store(key, JSON.stringify(boxes.map(function (b) { return b.checked ? 1 : 0; })));
+    }
+    upd();
+  });
+
+  /* ---- name builder ---- */
+  (function () {
+    var wrap = document.getElementById('builder'); if (!wrap) return;
+    var inputs = Array.prototype.slice.call(wrap.querySelectorAll('input')), out = document.getElementById('builderVerdict');
+    function upd() {
+      var on = inputs.filter(function (i) { return i.checked; }).map(function (i) { return i.value; });
+      var n = on.length, core = on.indexOf('1') > -1 && on.indexOf('2') > -1, fmtFirst = n === 1 && on[0] === '7';
+      out.className = 'verdict';
+      if (n === 0) { out.textContent = 'Пока ничего не отмечено.'; return; }
+      if (!core) { out.classList.add('warn'); out.textContent = 'Почти обязательны первые два: сегмент и проблема. Без них человек не поймёт, что это про него.'; return; }
+      if (n < 3) { out.classList.add('warn'); out.textContent = 'Основа есть. Рабочее название собирается из трёх-четырёх элементов: добавьте ещё один и перечитайте вслух.'; return; }
+      if (n <= 5) { out.classList.add('good'); out.textContent = 'Хороший набор: ' + n + ' элемента. Перечитайте вслух: если не спотыкаетесь, название готово.'; if (n === 5) out.textContent = 'Хороший набор: 5 элементов. Перечитайте вслух: если споткнулись, последний элемент убираете.'; return; }
+      out.classList.add('warn'); out.textContent = 'Все семь в одно название не влезают и не должны. Как только споткнулись на чтении, последний элемент убираете.';
+    }
+    inputs.forEach(function (i) { i.addEventListener('change', upd); });
+  })();
+
+  /* ---- big checklist ---- */
+  (function () {
+    var groups = Array.prototype.slice.call(document.querySelectorAll('#bigChecklist details.cg'));
+    var KEY = 'dm-mp-final';
+    var saved = {}; try { saved = JSON.parse(store(KEY) || '{}') || {}; } catch (e) {}
+    groups.forEach(function (g) {
+      var bs = g.querySelectorAll('input'); var s = saved[g.dataset.group] || [];
+      bs.forEach(function (b, i) { b.checked = !!s[i]; b.addEventListener('change', upd); });
+    });
+    document.getElementById('scoreReset').addEventListener('click', function () {
+      groups.forEach(function (g) { g.querySelectorAll('input').forEach(function (b) { b.checked = false; }); }); upd();
+    });
+    function upd() {
+      var mustDone = 0, mustTotal = 0, data = {}, firstOpen = null;
+      groups.forEach(function (g) {
+        var bs = Array.prototype.slice.call(g.querySelectorAll('input'));
+        var n = bs.filter(function (b) { return b.checked; }).length, all = n === bs.length;
+        var gc = g.querySelector('.gc'); gc.textContent = all ? '✓ ' + n + '/' + bs.length : n + '/' + bs.length; gc.classList.toggle('done', all);
+        if (g.dataset.must === '1') { mustTotal++; if (all) mustDone++; }
+        data[g.dataset.group] = bs.map(function (b) { return b.checked ? 1 : 0; });
+      });
+      document.getElementById('scoreMust').textContent = mustDone + ' из ' + mustTotal;
+      document.getElementById('scoreBar').style.width = (mustDone / mustTotal * 100) + '%';
+      var v = document.getElementById('scoreVerdict');
+      v.textContent = mustDone === mustTotal ? 'Все разделы закрыты. Мини-продукт можно собирать и запускать.' : 'Если хоть один ответ «нет», продукт недожат.';
+      store(KEY, JSON.stringify(data));
+    }
+    upd();
+  })();
+})();
+</script>
+<script>
+(function () {
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+  function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  var toast = document.getElementById('toast'), tt;
+  function copyText(text, btn, label) {
+    function done() { toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(function () { toast.classList.remove('show'); }, 1400); if (btn) { btn.textContent = 'Готово'; setTimeout(function () { btn.textContent = label; }, 1400); } }
+    function fallback() { var ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch (e) {} document.body.removeChild(ta); }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+  }
+
+  /* ---- формулировка облегчения ---- */
+  (function () {
+    var box = document.getElementById('relief'); if (!box) return;
+    var ins = box.querySelectorAll('input'), out = document.getElementById('reliefOut');
+    var saved = {}; try { saved = JSON.parse(store('dm-mp-relief') || '{}') || {}; } catch (e) {}
+    ins.forEach(function (i) { i.value = saved[i.dataset.r] || ''; i.addEventListener('input', upd); });
+    function upd() {
+      var d = {}; ins.forEach(function (i) { d[i.dataset.r] = i.value.trim(); }); store('dm-mp-relief', JSON.stringify(d));
+      out.className = 'verdict';
+      if (!d.stop || !d.can) { out.textContent = d.stop || d.can ? 'Не дописывается конкретикой, значит затык выбран неудачно.' : 'Заполните оба поля.'; if (d.stop || d.can) out.classList.add('warn'); return; }
+      var all = (d.stop + ' ' + d.can).toLowerCase();
+      if (/лучше понима|разбира(ться|ется) в теме|понимать тему/.test(all)) { out.classList.add('warn'); out.textContent = 'Если ответ звучит как «он будет лучше понимать тему», мини-продукта нет. Есть лекция.'; return; }
+      out.classList.add('good'); out.textContent = '«После этого продукта человек перестанет ' + d.stop + ' и сможет ' + d.can + '»';
+    }
+    upd();
+  })();
+
+  /* ---- переход к формату ---- */
+  document.querySelectorAll('.fmt[data-goto]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var t = document.getElementById(b.dataset.goto); if (!t) return;
+      t.click(); document.getElementById('fTabs').scrollIntoView({ block: 'start' });
+    });
+  });
+
+  /* ---- копировать пустой шаблон ---- */
+  var cb = document.getElementById('copyBlank');
+  if (cb) cb.addEventListener('click', function () {
+    var b = cb.parentElement, lines = [];
+    b.querySelectorAll('p, li').forEach(function (n) { lines.push((n.tagName === 'LI' ? '- ' : '') + n.textContent.trim()); });
+    copyText(lines.join('\n'), cb, 'Копировать шаблон');
+  });
+
+  /* ---- конструктор описания ---- */
+  (function () {
+    var box = document.getElementById('konstruktor'); if (!box) return;
+    var ins = Array.prototype.slice.call(box.querySelectorAll('input[data-k]')), prev = document.getElementById('kPreview'), warn = document.getElementById('kWarn');
+    var PH = { ctx: 'для [кого], [где применяется]', num: '[Число или объём]', what: '[что это]', res: '[конкретный результат]', obj: '[возражение]', prod: '[Что это за продукт]', res2: '[результат]', term: '[срок]', fear: '[чего боятся]', b1: '[Основной массив: сколько и чего, плюс формат]', b2: '[Второй инструмент, усиливающий основное]', b3: '[Третий инструмент или разбор]', b4: '[Разбор типичных ошибок]', b5: '[Неожиданный бонус]', b6: '[Где лежит и в каком виде]', fin: '[Финальная строка про выгоду: сравнение цены с реальной ценностью]' };
+    var saved = {}; try { saved = JSON.parse(store('dm-mp-builder') || '{}') || {}; } catch (e) {}
+    ins.forEach(function (i) { i.value = saved[i.dataset.k] || ''; i.addEventListener('input', render); });
+    function v(k) { var i = ins.filter(function (x) { return x.dataset.k === k; })[0]; return i ? i.value.trim() : ''; }
+    function h(k) { var x = v(k); return x ? esc(x) : '<span class="ph">' + esc(PH[k]) + '</span>'; }
+    function t(k) { return v(k) || PH[k]; }
+    function render() {
+      var d = {}; ins.forEach(function (i) { d[i.dataset.k] = i.value; }); store('dm-mp-builder', JSON.stringify(d));
+      var html = '';
+      if (v('ctx')) html += '<p class="k-c">(' + esc(v('ctx')) + ')</p>';
+      html += '<p class="k-t">' + h('num') + ' ' + h('what') + ' для ' + h('res') + ', даже если ' + h('obj') + '</p>';
+      html += '<p>' + h('prod') + ', который ' + h('res2') + ' за ' + h('term') + ', без ' + h('fear') + '.</p><ul>';
+      ['b1','b2','b3','b4','b5','b6'].forEach(function (k) { html += '<li>' + h(k) + '</li>'; });
+      html += '</ul><p class="k-f">' + h('fin') + '</p>';
+      prev.innerHTML = html;
+      var all = ins.map(function (i) { return i.value.toLowerCase(); }).join(' ');
+      warn.className = 'verdict';
+      if (/гайд|чек-лист|чеклист/.test(all)) { warn.classList.add('warn'); warn.textContent = 'Забудьте слова «гайд» и «чек-лист». За гайд платить жалко, а за нормальный продукт нет.'; }
+      else warn.textContent = '';
+    }
+    document.getElementById('kCopy').addEventListener('click', function () {
+      var lines = [];
+      if (v('ctx')) lines.push('(' + v('ctx') + ')');
+      lines.push(t('num') + ' ' + t('what') + ' для ' + t('res') + ', даже если ' + t('obj'));
+      lines.push(''); lines.push(t('prod') + ', который ' + t('res2') + ' за ' + t('term') + ', без ' + t('fear') + '.'); lines.push('');
+      ['b1','b2','b3','b4','b5','b6'].forEach(function (k) { if (v(k) || !ins.some(function (i) { return /^b/.test(i.dataset.k) && i.value.trim(); })) lines.push('- ' + t(k)); });
+      lines.push(''); lines.push(t('fin'));
+      copyText(lines.join('\n'), this, 'Копировать описание');
+    });
+    document.getElementById('kClear').addEventListener('click', function () { ins.forEach(function (i) { i.value = ''; }); render(); });
+    render();
+  })();
+
+  /* ---- калькулятор цены ---- */
+  (function () {
+    var p = document.getElementById('cPrice'), a = document.getElementById('cAlt'), out = document.getElementById('cOut'); if (!p) return;
+    var saved = {}; try { saved = JSON.parse(store('dm-mp-calc') || '{}') || {}; } catch (e) {}
+    p.value = saved.p || ''; a.value = saved.a || '';
+    function fmt(n) { return Math.round(n).toLocaleString('ru-RU'); }
+    function upd() {
+      store('dm-mp-calc', JSON.stringify({ p: p.value, a: a.value }));
+      var price = parseFloat(p.value), alt = parseFloat(a.value), msgs = [], cls = 'good';
+      if (!(price > 0)) { out.className = 'verdict'; out.textContent = 'Заполните оба поля.'; return; }
+      if (price < 500) { msgs.push('Ниже пятисот продукт воспринимается несерьёзно.'); cls = 'warn'; }
+      else if (price > 3000) { msgs.push('Выше трёх тысяч решение перестаёт быть импульсным и требует полноценного прогрева.'); cls = 'warn'; }
+      else msgs.push('Цена в вилке 500-3000 рублей.');
+      if (alt > 0) {
+        var r = alt / price;
+        if (r >= 2) { var n = r >= 10 ? Math.round(r) : Math.round(r * 10) / 10, word = (n % 1 !== 0 || ([2,3,4].indexOf(n % 10) > -1 && [12,13,14].indexOf(n % 100) < 0)) ? 'раза' : 'раз'; msgs.push('Альтернатива дороже в ' + String(n).replace('.', ',') + ' ' + word + '. Назовите её рядом с ценой: «' + fmt(alt) + ' там, ' + fmt(price) + ' здесь».'); }
+        else { msgs.push('Альтернатива дороже меньше чем в два раза. Ценность должна быть в разы выше цены: добавьте слои или найдите альтернативу дороже.'); cls = 'warn'; }
+      }
+      out.className = 'verdict ' + cls; out.textContent = msgs.join(' ');
+    }
+    p.addEventListener('input', upd); a.addEventListener('input', upd); upd();
+  })();
+})();
+</script>
+</body>
+</html>
